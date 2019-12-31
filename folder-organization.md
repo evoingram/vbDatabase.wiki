@@ -1,5 +1,5 @@
 # folder organization in '\Production\2InProgress':<br>
-0000           Job Number<br>
+* * 0000           Job Number<br>
 * Audio:         Audio files<br>
 * Notes:         Paperwork provided<br>
 * FTP:           ZIPs for distribution<br>
