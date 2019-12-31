@@ -1,12 +1,12 @@
-# folder organization in '\Production\2InProgress':
-####           Job Number
-Audio:         Audio files
-Notes:         Paperwork provided
-FTP:           ZIPs for distribution
-Backups:       Backups of final files
-WorkingFiles:  various csvs, ps/log files, 'work' files where info is pulled from, non-client/non-employee facing files
-
-# ZIP files are labeled as:
-####-Audio
-####-AudioTranscripts
-####-Transcripts
+# folder organization in '\Production\2InProgress':<br>
+####           Job Number<br>
+Audio:         Audio files<br>
+Notes:         Paperwork provided<br>
+FTP:           ZIPs for distribution<br>
+Backups:       Backups of final files<br>
+WorkingFiles:  various csvs, ps/log files, 'work' files where info is pulled from, non-client/non-employee facing files<br>
+<br>
+# ZIP files are labeled as:<br>
+####-Audio<br>
+####-AudioTranscripts<br>
+####-Transcripts<br>
