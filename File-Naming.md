@@ -1,4 +1,3 @@
-# File Naming:
 <br><br>
 ## ZIP files are labeled as:<br>
 * 0000-Audio<br>
