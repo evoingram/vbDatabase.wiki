@@ -4,8 +4,8 @@
 * [File Naming](https://github.com/evoingram/VBProjects/wiki/File-Naming)
 * [Folder Organization](https://github.com/evoingram/VBProjects/wiki/Folder-Organization)
 * [Global Variables](https://github.com/evoingram/VBProjects/wiki/Global-Variables)
-* [New Site Skeleton](https://github.com/evoingram/VBProjects/wiki/New-Site-Skeleton)
 * [References/Libraries](https://github.com/evoingram/VBProjects/wiki/References-Libraries)
+* [Ported Prototype](https://github.com/evoingram/VBProjects/wiki/New-Site-Skeleton)
 
 # Links of Interest
 
