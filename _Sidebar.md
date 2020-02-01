@@ -9,19 +9,19 @@
 
 # Links of Interest
 
-* [References/Libraries Used](https://github.com/evoingram/VBProjects/wiki/1.-General----References-Libraries)
-* [DB Table Schema](https://github.com/evoingram/VBProjects/blob/master/database/doc_rptObjects.pdf)
-* [DB SQL Queries](https://github.com/evoingram/VBProjects/blob/master/database/SQL_Queries.pdf)
-* [DB SQL Queries Text & SQL Files](https://github.com/evoingram/VBProjects/tree/master/database/sql-queries)
+* [References/Libraries](https://github.com/evoingram/VBProjects/wiki/1.-General----References-Libraries)
+* [DB Table Schema Report](https://github.com/evoingram/VBProjects/blob/master/database/doc_rptObjects.pdf)
+* [DB SQL Queries Report](https://github.com/evoingram/VBProjects/blob/master/database/SQL_Queries.pdf)
+* [DB SQL Queries Text & SQL](https://github.com/evoingram/VBProjects/tree/master/database/sql-queries)
 * [DB Forms Info](https://github.com/evoingram/VBProjects/blob/master/database/Forms_Info.pdf)
 * [DB Relationship Report](https://github.com/evoingram/VBProjects/blob/master/database/RelationshipReport.pdf)
 * [DB Classes](https://github.com/evoingram/VBProjects/tree/master/database/classes)
 * [DB Modules](https://github.com/evoingram/VBProjects/tree/master/database/modules)
-* [DB Forms Code](https://github.com/evoingram/VBProjects/tree/master/database/forms%20code)
+* [DB Forms](https://github.com/evoingram/VBProjects/tree/master/database/forms%20code)
 
-* [Speech Recognition Batch Files](https://github.com/evoingram/VBProjects/blob/master/database/speech/)
-* [Batch Files/VBScripts Used](https://github.com/evoingram/VBProjects/tree/master/database/scripts)
-* [Excel Files Used](https://github.com/evoingram/VBProjects/tree/master/database/InProgressExcels) 
+* [Speech Recognition](https://github.com/evoingram/VBProjects/blob/master/database/speech/)
+* [Batch Files/VBScripts](https://github.com/evoingram/VBProjects/tree/master/database/scripts)
+* [Excel Files](https://github.com/evoingram/VBProjects/tree/master/database/InProgressExcels)
 
 * [Word Templates](https://github.com/evoingram/VBProjects/tree/master/database/Templates)
 
