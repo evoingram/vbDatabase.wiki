@@ -12,7 +12,6 @@
 
 # Links of Interest
 
-* [References/Libraries](https://github.com/evoingram/VBProjects/wiki/1.-General----References-Libraries)
 * [DB Table Schema Report](https://github.com/evoingram/VBProjects/blob/master/database/doc_rptObjects.pdf)
 * [DB SQL Queries Report](https://github.com/evoingram/VBProjects/blob/master/database/SQL_Queries.pdf)
 * [DB SQL Queries Text & SQL](https://github.com/evoingram/VBProjects/tree/master/database/sql-queries)
