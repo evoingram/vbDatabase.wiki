@@ -4,6 +4,8 @@ This wiki contains a little explanation of what's going on in the database.  See
 
 Everything in this wiki is subject to change, because I am currently refactoring this to clean up the amateur hours I used to make this :D.  So don't be surprised if the code doesn't match the wiki exactly.  It'll probably be pretty close, but not exact.
 
+Each page about a module generally lists each function and a brief description of what that function does. 
+
 * [References/Libraries Used](https://github.com/evoingram/VBProjects/wiki/1.-General----References-Libraries)
 * [DB Table Schema](https://github.com/evoingram/VBProjects/blob/master/database/doc_rptObjects.pdf)
 * [DB SQL Queries](https://github.com/evoingram/VBProjects/blob/master/database/SQL_Queries.pdf)
