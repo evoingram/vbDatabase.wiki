@@ -6,7 +6,7 @@ Everything in this wiki is subject to change, because I am currently refactoring
 
 Each page about a module generally lists each function within that module and a brief description of what that function does, as well as its arguments.
 
-Links of Interest: 
+Other Links of Interest: 
 * [References/Libraries Used](https://github.com/evoingram/VBProjects/wiki/1.-General----References-Libraries)
 * [DB Table Schema](https://github.com/evoingram/VBProjects/blob/master/database/doc_rptObjects.pdf)
 * [DB SQL Queries](https://github.com/evoingram/VBProjects/blob/master/database/SQL_Queries.pdf)
