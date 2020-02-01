@@ -18,11 +18,9 @@
 * [DB Classes](https://github.com/evoingram/VBProjects/tree/master/database/classes)
 * [DB Modules](https://github.com/evoingram/VBProjects/tree/master/database/modules)
 * [DB Forms](https://github.com/evoingram/VBProjects/tree/master/database/forms%20code)
-
 * [Speech Recognition](https://github.com/evoingram/VBProjects/blob/master/database/speech/)
 * [Batch Files/VBScripts](https://github.com/evoingram/VBProjects/tree/master/database/scripts)
 * [Excel Files](https://github.com/evoingram/VBProjects/tree/master/database/InProgressExcels)
-
 * [Word Templates](https://github.com/evoingram/VBProjects/tree/master/database/Templates)
 
 # Modules
