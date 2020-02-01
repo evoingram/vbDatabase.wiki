@@ -23,4 +23,3 @@ Other Links of Interest:
 * [Excel Files Used](https://github.com/evoingram/VBProjects/tree/master/database/InProgressExcels) 
 
 * [Word Templates](https://github.com/evoingram/VBProjects/tree/master/database/Templates)
-(/Templates/Other/ is for archive purposes only, not currently used)
