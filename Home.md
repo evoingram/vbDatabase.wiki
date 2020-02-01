@@ -1,8 +1,11 @@
+
 # Transcript Production DB Wiki
+
+Everything in this wiki is subject to change, because I am currently refactoring this to clean up :D.  So don't be surprised if the code doesn't match the wiki exactly.  It'll probably be pretty close, but not exact.
 
 ## General
 
-This wiki contains a little explanation of what's going on in the database.  See right-hand list for links to more details.  Start with "About This Database" for an explanation of what it does.  Everything in this wiki is subject to change, because I am currently refactoring this to clean up :D.  So don't be surprised if the code doesn't match the wiki exactly.  It'll probably be pretty close, but not exact.
+This wiki contains a little explanation of what's going on in the database.  See right-hand list for links to more details.  Start with "About This Database" for an explanation of what it does.  
 
 ## Links of Interest
 
