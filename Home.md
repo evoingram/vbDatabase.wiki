@@ -1,4 +1,4 @@
-# Welcome to my transcript production database wiki!
+# Transcript Production DB Wiki
 
 ## General
 
