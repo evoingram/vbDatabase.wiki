@@ -1,11 +1,12 @@
-Welcome to the VBProjects wiki!
+Welcome to my transcript production database wiki!
 
-This wiki contains a little explanation of what's going on in the database.  See right-hand list for links to more details.  Each page has a list of the functions within that module, a description what it does, and any arguments it requires.
+This wiki contains a little explanation of what's going on in the database.  See right-hand list for links to more details.  Start with "About This Database" for an explanation of what it does.
 
 Everything in this wiki is subject to change, because I am currently refactoring this to clean up :D.  So don't be surprised if the code doesn't match the wiki exactly.  It'll probably be pretty close, but not exact.
 
 Each page about a module generally lists each function within that module and a brief description of what that function does, as well as its arguments.
 
+Links of Interest: 
 * [References/Libraries Used](https://github.com/evoingram/VBProjects/wiki/1.-General----References-Libraries)
 * [DB Table Schema](https://github.com/evoingram/VBProjects/blob/master/database/doc_rptObjects.pdf)
 * [DB SQL Queries](https://github.com/evoingram/VBProjects/blob/master/database/SQL_Queries.pdf)
