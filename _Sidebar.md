@@ -26,6 +26,7 @@
 # Modules
 
 * [AdminFunctions](https://github.com/evoingram/VBProjects/wiki/AdminFunctions)
+* [Citations](https://github.com/evoingram/VBProjects/wiki/Citations)
 * [CurrentCaseInfo](https://github.com/evoingram/VBProjects/wiki/CurrentCaseInfo)
 * [DocGen](https://github.com/evoingram/VBProjects/wiki/DocGen)
 * [Invoicing](https://github.com/evoingram/VBProjects/wiki/Invoicing)
