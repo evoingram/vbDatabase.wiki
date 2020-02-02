@@ -177,9 +177,14 @@ I am working on an online version of my access database, and these are some note
      * be project manager/view as project manager
 
 ### Automation Components:
-     * create new pp invoice
-     * edit current pp invoice
-     * cancel pp invoice
-     * issue refund
-     * send balance due invoice
+* create new pp invoice
+* create new wunderlist tasks
+* select wunderlist list
+* create new wunderlist list
+* email notification
+* generate document
+* edit current pp invoice
+* cancel pp invoice
+* issue refund
+* send balance due invoice
      * 
