@@ -142,6 +142,7 @@ I am working on an online version of my access database, and these are some note
      * send invoice reminders
      * roman numeral converter
      * commonly used references (judge names of a jurisdiction, measurements, whatever else)
+     * pay transcribers/proofers
 
 ### Transcriber
 * Dashboard
@@ -183,6 +184,7 @@ I am working on an online version of my access database, and these are some note
      * be project manager/view as project manager
      * roman numeral converter
      * commonly used references (judge names of a jurisdiction, measurements, whatever else)
+     * pay payroll/contractor bills
 
 ### Automation Components:
 * create new pp invoice
