@@ -140,6 +140,8 @@ I am working on an online version of my access database, and these are some note
      * Ability to add tasks to different to-do apps
      * submit admin tickets
      * send invoice reminders
+     * roman numeral converter
+     * commonly used references (judge names of a jurisdiction, measurements, whatever else)
 
 ### Transcriber
 * Dashboard
@@ -155,6 +157,8 @@ I am working on an online version of my access database, and these are some note
      * link to player
      * Send Email Notification (automatic, not transcriber-initiated)
      * Ability to add tasks to different to-do apps
+     * roman numeral converter
+     * commonly used references (judge names of a jurisdiction, measurements, whatever else)
 
 ### Proofer
 * Dashboard
@@ -165,6 +169,8 @@ I am working on an online version of my access database, and these are some note
      * link to player
      * Send Email Notification (automatic, not proofer-initiated)
      * Ability to add tasks to different to-do apps
+     * roman numeral converter
+     * commonly used references (judge names of a jurisdiction, measurements, whatever else)
 
 ### Admin
 * Dashboard
@@ -175,6 +181,8 @@ I am working on an online version of my access database, and these are some note
      * Ability to add tasks to different to-do apps
      * Assign projects to managers
      * be project manager/view as project manager
+     * roman numeral converter
+     * commonly used references (judge names of a jurisdiction, measurements, whatever else)
 
 ### Automation Components:
 * create new pp invoice
