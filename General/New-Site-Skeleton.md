@@ -15,7 +15,7 @@ I am working on an online version of my access database, and these are some note
 
 ## Transcript Production
 ### Stage 1
-* ** (customer) Put case info in **
+* **(customer) Put case info in**
 * (customer) Put order info in  **
 * (customer) upload audio if necessary **
 * (company) order audio if necessary 
