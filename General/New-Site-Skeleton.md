@@ -186,5 +186,9 @@ I am working on an online version of my access database, and these are some note
 * edit current pp invoice
 * cancel pp invoice
 * issue refund
+* import case from case mgmt api
+* send push/cortana notification
+* update/generate cortana cards
+* get authority from courtlistener/internal database
 * send balance due invoice
      * 
