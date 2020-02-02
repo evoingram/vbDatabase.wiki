@@ -113,8 +113,12 @@ I am working on an online version of my access database, and these are some note
 
 
 ### Proofer
-     * 
-     * 
+     * download audio 
+     * link to player
+     * link to document in office online
 
 ### Admin
-     * 
+     * Add users of any type
+
+### Multi-User Components:
+     * Send Email Notification
