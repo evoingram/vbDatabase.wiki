@@ -59,8 +59,10 @@
 * Have AQC generate autocorrect, spellings/info document  
      * Can't do autocorrect remotely, will have to hook up some other way 
 * Have AQC send to transcriber 
+* (company) Have AQC send transcriber notification (push, email, cortana, text)
 * Have transcriber upload to AQC 
 * Have AQC tell OAPI to process the document, and save on AQC 
+* (company) Have AQC send proofer notification (push, email, cortana, text)
 * Have AQC send to proofer  
 * Have proofer audio-proof in OAPI 
 * Have AQC tell OAPI to process document, and save on AQC 
