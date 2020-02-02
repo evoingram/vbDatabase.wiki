@@ -77,3 +77,4 @@
 * AQC should be able to pay/track contractor pay 
 * AQC should be able to plug into various case mgmt APIs 
 * AQC mobile app version should be able to record audio 
+* Need manager of each project for whom notifications will go to 
