@@ -16,10 +16,10 @@ I am working on an online version of my access database, and these are some note
 ## Transcript Production
 ### Stage 1
 * **(customer) Put case info in**
-* (customer) Put order info in  **
-* (customer) upload audio if necessary **
+* **(customer) Put order info in**
+* **(customer) upload audio if necessary**
 * (company) order audio if necessary 
-*** (customer) pay deposit **
+* **(customer) pay deposit**
 * (company) auto-bill if previously approved 
 * (company) send order confirmation 
 * (company) update transcript status 
@@ -43,7 +43,7 @@ I am working on an online version of my access database, and these are some note
 * (company) update transcript status 
 * (company) Have AQC send customer notification (push, email, cortana, text)
 ### Stage 4
-*** (customer) update w/ spellings if possible/necessary **
+* **(customer) update w/ spellings if possible/necessary**
 * (company) finalize transcript 
 * (company) make various versions of transcript 
 * (company) create transcript zip 
