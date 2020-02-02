@@ -49,7 +49,7 @@ I am working on an online version of my access database, and these are some note
 * (company) create transcript zip 
 * (company) upload transcript ZIP/documents
 * (company) send to customer 
-* (company) issue refund if necessary 
+* (company) issue refund or bill as necessary 
 * (company) update transcript status(company) 
 * (company) Have AQC send customer notification (push, email, cortana, text)
 
