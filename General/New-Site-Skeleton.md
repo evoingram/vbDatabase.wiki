@@ -114,6 +114,9 @@ I am working on an online version of my access database, and these are some note
      * Ability to add due date to different calendar/to-do apps
 
 ### Project Manager
+* Login
+* Register
+* Profile
 * Dashboard
      * assign proofer/transcriber
      * add new proofer/transcriber
@@ -145,6 +148,9 @@ I am working on an online version of my access database, and these are some note
      * pay transcribers/proofers
 
 ### Transcriber
+* Login
+* Register
+* Profile
 * Dashboard
      * Available Job List
      * View Currently Assigned Jobs
@@ -162,6 +168,9 @@ I am working on an online version of my access database, and these are some note
      * commonly used references (judge names of a jurisdiction, measurements, whatever else)
 
 ### Proofer
+* Login
+* Register
+* Profile
 * Dashboard
      * link to player
      * link to document in office online
@@ -174,6 +183,9 @@ I am working on an online version of my access database, and these are some note
      * commonly used references (judge names of a jurisdiction, measurements, whatever else)
 
 ### Admin
+* Login
+* Register
+* Profile
 * Dashboard
      * Add users of any type
      * download audio
