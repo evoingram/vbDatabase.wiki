@@ -105,19 +105,33 @@ I am working on an online version of my access database, and these are some note
      * download audio
      * link to player
      * Send Email Notification (automatic, not customer-initiated)
-     * 
+     * Ability to add due date to different calendar/to-do apps
 
 ### Project Manager
 * Dashboard
      * assign proofer/transcriber
      * add new proofer/transcriber
-     * process jobs further
+     * process jobs
      * view reports, schedules
+          * sales by time period
+          * current schedule/coverage
+          * list of all jobs assigned
+          * unassigned jobs
+          * jobs by stage
+          * sales by customer
+          * view invoice/any job's info 
+          * search jobs
+          * search citations
+          * edit citations
+          * edit jobs
      * submit IT support tickets
      * Profile
      * download audio
      * link to player
      * Send Email Notification (mostly automatic)
+     * Deliver transcript
+     * Ability to add tasks to different to-do apps
+     * submit admin tickets
 
 ### Transcriber
 * Dashboard
@@ -132,6 +146,7 @@ I am working on an online version of my access database, and these are some note
      * download audio
      * link to player
      * Send Email Notification (automatic, not transcriber-initiated)
+     * Ability to add tasks to different to-do apps
 
 ### Proofer
 * Dashboard
@@ -141,6 +156,7 @@ I am working on an online version of my access database, and these are some note
      * download audio
      * link to player
      * Send Email Notification (automatic, not proofer-initiated)
+     * Ability to add tasks to different to-do apps
 
 ### Admin
 * Dashboard
@@ -148,6 +164,8 @@ I am working on an online version of my access database, and these are some note
      * download audio
      * link to player
      * Send Email Notification
+     * Ability to add tasks to different to-do apps
+     * Assign projects to managers
 
 ### Multi-User Components:
      * 
