@@ -102,15 +102,22 @@ I am working on an online version of my access database, and these are some note
      * Payment Status
      * Area for dealing with spellings
      * Notification History
+     * download audio
+     * link to player
+     * Send Email Notification (automatic, not customer-initiated)
      * 
 
 ### Project Manager
-* assign proofer/transcriber
-* add new proofer/transcriber
-* process jobs further
-* view reports, schedules
-* submit IT support tickets
-* Profile
+* Dashboard
+     * assign proofer/transcriber
+     * add new proofer/transcriber
+     * process jobs further
+     * view reports, schedules
+     * submit IT support tickets
+     * Profile
+     * download audio
+     * link to player
+     * Send Email Notification (mostly automatic)
 
 ### Transcriber
 * Dashboard
@@ -122,18 +129,25 @@ I am working on an online version of my access database, and these are some note
      * ability to download/use generated autocorrect file
      * payment history
      * invoice
+     * download audio
+     * link to player
+     * Send Email Notification (automatic, not transcriber-initiated)
 
 ### Proofer
 * Dashboard
      * link to player
      * link to document in office online
      * Profile
+     * download audio
+     * link to player
+     * Send Email Notification (automatic, not proofer-initiated)
 
 ### Admin
 * Dashboard
      * Add users of any type
+     * download audio
+     * link to player
+     * Send Email Notification
 
 ### Multi-User Components:
-     * Send Email Notification
-     * link to player
-     * download audio
+     * 
