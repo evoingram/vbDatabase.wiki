@@ -1,7 +1,8 @@
+# Ported Prototype
 * Marketing Website with login 
+
+## Customer Facing
 * Need one full process for each jurisdiction  
-<br> 
-<br>
 * Login to dashboard (see wire frame)
 * Organized by case 
 * Case info on the left side, buttons to add case on left 
@@ -9,10 +10,9 @@
 * specific date info at top of transcript (see wire frame)
 * Order history below (see wire frame)
 * Status sidebar (info/audio/payment)  (stage 1-4) 
-<br> 
-<br>
-<br> 
-<br>
+
+## Transcript Production
+### Stage 1
 * (customer) Put case info in 
 * (customer) Put order info in  
 * (customer) upload audio if necessary 
@@ -21,8 +21,7 @@
 * (company) auto-bill if previously approved 
 * (company) send order confirmation 
 * (company) update transcript status 
-<br> 
-<br>
+### Stage 2
 * (company) put on availability calendar/schedule tasks 
 * (company) send out to various Wunderlist lists transcriber 
 * (company) possibly send out to transcriber 
@@ -31,14 +30,12 @@
 * (company) receive from transcriber 
 * (company) process from transcriber 
 * (company) update transcript status 
-<br> 
-<br>
+### Stage 3
 * (company) audio proof (possibly send to proofer) 
 * (company) send out to various Wunderlist lists proofer 
 * (company) receive from proofer 
 * (company) update transcript status 
-<br> 
-<br>
+### Stage 4
 * (customer) update w/ spellings if possible/necessary 
 * (company) finalize transcript 
 * (company) make various versions of transcript 
@@ -47,10 +44,8 @@
 * (company) send to customer 
 * (company) issue refund if necessary 
 * (company) update transcript status(company) 
-<br> 
-<br>
-<br> 
-<br>
+
+## OAPI Connectivity Needs
 * Keep templates on OAPI 
 * Have AQC tell OAPI to generate documents and save on AQC 
 * might have to save a copy on sharepoint and copy the copy 
@@ -65,10 +60,7 @@
 * Have AQC tell OAPI to process document, and save on AQC 
 * Have AQC interact with customer about spellings/details 
 * Have AQC tell OAPI to finalize transcript, save all versions, and save on AQC 
-<br> 
-<br>
-<br> 
-<br>
+## Other Things Needed
 * Need to be able to add proofer, transcriber users 
 * Need to be able to send invoice reminders to customers 
 * Need to be able to track expenses 
