@@ -1,3 +1,5 @@
+I am working on an online version of my access database, and these are some notes about how it will be set up.
+
 # Ported Prototype
 * Marketing Website with login 
 
@@ -58,21 +60,21 @@
      * Include onenote summary 
 * Have AQC generate autocorrect, spellings/info document  
      * Can't do autocorrect remotely, will have to hook up some other way 
-* Have AQC send to transcriber 
-* (company) Have AQC send transcriber notification (push, email, cortana, text)
+* Have AQC send job to transcriber 
+* Have AQC send transcriber notification (push, email, cortana, text)
 * Have transcriber upload to AQC 
 * Have AQC tell OAPI to process the document, and save on AQC 
-* (company) Have AQC send proofer notification (push, email, cortana, text)
-* Have AQC send to proofer  
+* Have AQC send proofer notification (push, email, cortana, text)
+* Have AQC send job to proofer  
 * Have proofer audio-proof in OAPI 
 * Have AQC tell OAPI to process document, and save on AQC 
 * Have AQC interact with customer about spellings/details 
 * Have AQC tell OAPI to finalize transcript, save all versions, and save on AQC 
 * Have AQC send customer notifications (push, email, cortana, text)
 ## Other Things Needed
-* Need to be able to add proofer, transcriber users 
-* Need to be able to send invoice reminders to customers 
-* Need to be able to track expenses 
+* AQC should be able to add proofer, transcriber, project manager users 
+* AQC should be able to send invoice reminders to customers 
+* AQC should be able to track expenses 
 * AQC should be able to generate company sales, expenses, job status, assignment, taxes reports 
 * AQC should be able to pay/track contractor pay 
 * AQC should be able to plug into various case mgmt APIs 
