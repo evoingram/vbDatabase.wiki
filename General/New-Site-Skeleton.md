@@ -44,9 +44,9 @@
 * Keep templates on OAPI 
 * Have AQC tell OAPI to generate documents and save on AQC 
 * might have to save a copy on sharepoint and copy the copy 
-   * Include onenote summary 
+     * Include onenote summary 
 * Have AQC generate autocorrect, spellings/info document  
-   * Can't do autocorrect remotely, will have to hook up some other way 
+     * Can't do autocorrect remotely, will have to hook up some other way 
 * Have AQC send to transcriber 
 * Have transcriber upload to AQC 
 * Have AQC tell OAPI to process the document, and save on AQC 
