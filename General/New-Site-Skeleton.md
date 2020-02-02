@@ -82,3 +82,39 @@ I am working on an online version of my access database, and these are some note
 * AQC should be able to plug into various case mgmt APIs 
 * AQC mobile app version should be able to record audio 
 * Need manager of each project for whom notifications will go to 
+
+
+## Site Skeleton/Components:
+
+### Customer:
+ 
+* Login
+* Register
+* Profile
+* Dashboard
+     * Transcript Status 
+     * Order Status
+     * Info Review/Save Form
+     * Case History/Previous Order List by Date
+     * Upload Files
+     * Download Transcript
+     * Download Audio
+     * Make Payment
+     * Payment Status
+     * Area for dealing with spellings
+     * Notification History
+     * 
+
+### Project Manager
+     * 
+
+### Transcriber
+     * 
+
+
+### Proofer
+     * 
+     * 
+
+### Admin
+     * 
