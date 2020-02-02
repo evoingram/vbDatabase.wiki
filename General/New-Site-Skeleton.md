@@ -124,6 +124,7 @@ I am working on an online version of my access database, and these are some note
           * search citations
           * edit citations
           * edit jobs
+          * unpaid invoices
      * submit IT support tickets
      * Profile
      * download audio
@@ -132,6 +133,7 @@ I am working on an online version of my access database, and these are some note
      * Deliver transcript
      * Ability to add tasks to different to-do apps
      * submit admin tickets
+     * send invoice reminders
 
 ### Transcriber
 * Dashboard
@@ -166,6 +168,7 @@ I am working on an online version of my access database, and these are some note
      * Send Email Notification
      * Ability to add tasks to different to-do apps
      * Assign projects to managers
+     * be project manager/view as project manager
 
 ### Multi-User Components:
      * 
