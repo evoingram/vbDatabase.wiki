@@ -98,7 +98,6 @@ I am working on an online version of my access database, and these are some note
      * Case History/Previous Order List by Date
      * Upload Files
      * Download Transcript
-     * Download Audio
      * Make Payment
      * Payment Status
      * Area for dealing with spellings
@@ -106,19 +105,35 @@ I am working on an online version of my access database, and these are some note
      * 
 
 ### Project Manager
-     * 
+* assign proofer/transcriber
+* add new proofer/transcriber
+* process jobs further
+* view reports, schedules
+* submit IT support tickets
+* Profile
 
 ### Transcriber
-     * 
-
+* Dashboard
+     * Available Job List
+     * View Currently Assigned Jobs
+     * Profile
+     * link to transcribe in office online
+     * download autocorrect
+     * ability to download/use generated autocorrect file
+     * payment history
+     * invoice
 
 ### Proofer
-     * download audio 
+* Dashboard
      * link to player
      * link to document in office online
+     * Profile
 
 ### Admin
+* Dashboard
      * Add users of any type
 
 ### Multi-User Components:
      * Send Email Notification
+     * link to player
+     * download audio
