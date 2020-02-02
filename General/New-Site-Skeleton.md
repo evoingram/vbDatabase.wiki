@@ -92,6 +92,12 @@ I am working on an online version of my access database, and these are some note
 * Register
 * Profile
 * Dashboard
+     * enter case info
+     * enter per-date info
+     * import from case mgmt system
+     * record audio
+     * view related docs
+     * available document list
      * Transcript Status 
      * Order Status
      * Info Review/Save Form
@@ -170,5 +176,10 @@ I am working on an online version of my access database, and these are some note
      * Assign projects to managers
      * be project manager/view as project manager
 
-### Multi-User Components:
+### Automation Components:
+     * create new pp invoice
+     * edit current pp invoice
+     * cancel pp invoice
+     * issue refund
+     * send balance due invoice
      * 
