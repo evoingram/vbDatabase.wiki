@@ -15,9 +15,9 @@ I am working on an online version of my access database, and these are some note
 
 ## Transcript Production
 ### Stage 1
-** * (customer) Put case info in **
-** * (customer) Put order info in  **
-** * (customer) upload audio if necessary **
+* ** (customer) Put case info in **
+* (customer) Put order info in  **
+* (customer) upload audio if necessary **
 * (company) order audio if necessary 
 *** (customer) pay deposit **
 * (company) auto-bill if previously approved 
