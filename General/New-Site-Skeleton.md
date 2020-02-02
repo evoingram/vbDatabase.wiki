@@ -50,6 +50,7 @@ I am working on an online version of my access database, and these are some note
 * (company) upload transcript ZIP/documents
 * (company) send to customer 
 * (company) issue refund or bill as necessary 
+* **(customer) pay/receive balance as necessary**
 * (company) update transcript status
 * (company) Have AQC send customer notification (push, email, cortana, text)
 
