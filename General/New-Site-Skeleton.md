@@ -73,6 +73,7 @@ I am working on an online version of my access database, and these are some note
 * Have AQC send customer notifications (push, email, cortana, text)
 ## Other Things Needed
 * AQC should be able to add proofer, transcriber, project manager users 
+* AQC users should have access to certain documents and commands
 * AQC should be able to send invoice reminders to customers 
 * AQC should be able to track expenses 
 * AQC should be able to generate company sales, expenses, job status, assignment, taxes reports 
