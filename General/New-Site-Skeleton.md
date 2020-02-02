@@ -21,20 +21,25 @@
 * (company) auto-bill if previously approved 
 * (company) send order confirmation 
 * (company) update transcript status 
+* (company) Have AQC send customer notification (push, email, cortana, text)
 ### Stage 2
 * (company) put on availability calendar/schedule tasks 
 * (company) send out to various Wunderlist lists transcriber 
 * (company) possibly send out to transcriber 
+* (company) Have AQC send transcriber notification (push, email, cortana, text)
 * (company) generate documents 
 * (company) transcribe or have transcribed 
 * (company) receive from transcriber 
 * (company) process from transcriber 
 * (company) update transcript status 
+* (company) Have AQC send customer notification (push, email, cortana, text)
 ### Stage 3
 * (company) audio proof (possibly send to proofer) 
 * (company) send out to various Wunderlist lists proofer 
+* (company) Have AQC send proofer notification (push, email, cortana, text)
 * (company) receive from proofer 
 * (company) update transcript status 
+* (company) Have AQC send customer notification (push, email, cortana, text)
 ### Stage 4
 * (customer) update w/ spellings if possible/necessary 
 * (company) finalize transcript 
@@ -44,6 +49,7 @@
 * (company) send to customer 
 * (company) issue refund if necessary 
 * (company) update transcript status(company) 
+* (company) Have AQC send customer notification (push, email, cortana, text)
 
 ## OAPI Connectivity Needs
 * Keep templates on OAPI 
@@ -60,6 +66,7 @@
 * Have AQC tell OAPI to process document, and save on AQC 
 * Have AQC interact with customer about spellings/details 
 * Have AQC tell OAPI to finalize transcript, save all versions, and save on AQC 
+* Have AQC send customer notifications (push, email, cortana, text)
 ## Other Things Needed
 * Need to be able to add proofer, transcriber users 
 * Need to be able to send invoice reminders to customers 
