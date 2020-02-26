@@ -15,5 +15,4 @@ This is a list of links to elsewhere in the repo, outside the Wiki, to files or 
 
 Each page about a module generally lists each function within that module and a brief description of what that function does, as well as its arguments.
 
-
-[db schema](https://dbdesigner.page.link/gbEtfTr1XjgwDa2C7)
+[new db schema draft](https://dbdesigner.page.link/gbEtfTr1XjgwDa2C7)
