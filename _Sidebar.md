@@ -24,6 +24,7 @@
 * [Batch Files/VBScripts](https://github.com/evoingram/VBProjects/tree/master/database/scripts)
 * [Excel Files](https://github.com/evoingram/VBProjects/tree/master/database/InProgressExcels)
 * [Word Templates](https://github.com/evoingram/VBProjects/tree/master/database/Templates)
+* [new db schema draft](https://dbdesigner.page.link/gbEtfTr1XjgwDa2C7)
 
 # Modules
 
